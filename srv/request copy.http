@@ -1,0 +1,5 @@
+### Read Products
+
+GET http://localhost:8080/odata/v4/AdminService/Products
+Accept: application/json
+Authorization: Basic sabina:pass_sabina

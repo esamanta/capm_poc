@@ -1,0 +1,3 @@
+### Get all order items
+GET http://localhost:8080/odata/v4/OrdersService/OrderItems
+Accept: application/json
